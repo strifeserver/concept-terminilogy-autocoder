@@ -1,0 +1,42 @@
+{
+  "hospitalId": "HOSP-02",
+  "hospitalName": "St. Jude Regional Cancer Institute",
+  "ehrSystem": "Custom ClinicalDB Postgres",
+  "terms": [
+    {
+      "localCode": "SJRCI-DX-882",
+      "localTerm": "Malignancy of Colon / Adenocarcinoma of Sigmoid",
+      "department": "Colorectal Surgery",
+      "expectedMapping": "C18.9 / ICD-O-3: 8140/3",
+      "matchComplexity": "High Confidence (Direct anatomical & histological match)"
+    },
+    {
+      "localCode": "SJRCI-DX-441",
+      "localTerm": "Prostatic Adenocarcinoma Gleason 4+3",
+      "department": "Urology",
+      "expectedMapping": "C61",
+      "matchComplexity": "High Confidence (Includes Gleason grade)"
+    },
+    {
+      "localCode": "SJRCI-DX-209",
+      "localTerm": "Cervical Squamous Cell Neoplasm (Invasive)",
+      "department": "Gynecologic Oncology",
+      "expectedMapping": "C53.9 / ICD-O-3: 8070/3",
+      "matchComplexity": "High Confidence (Synonym Cervical Neoplasm -> Cervix uteri)"
+    },
+    {
+      "localCode": "SJRCI-DX-711",
+      "localTerm": "Acute Leukemia Precursor B-cell type",
+      "department": "Hematology",
+      "expectedMapping": "C91.0 / ICD-O-3: 9835/3",
+      "matchComplexity": "Medium (Requires linking Precursor B-cell -> ALL C91.0)"
+    },
+    {
+      "localCode": "SJRCI-NOTE-012",
+      "localTerm": "Pelvic fullness query recurrence or post-radiation fibrosis",
+      "department": "Radiation Oncology",
+      "expectedMapping": null,
+      "matchComplexity": "Unmatched / Review Required (Symptom / subjective impression)"
+    }
+  ]
+}

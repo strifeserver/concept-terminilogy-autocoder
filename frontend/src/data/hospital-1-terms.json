@@ -1,0 +1,42 @@
+{
+  "hospitalId": "HOSP-01",
+  "hospitalName": "Metro General Hospital (National Referral)",
+  "ehrSystem": "Legacy MedTech EMR v4.2",
+  "terms": [
+    {
+      "localCode": "MGH-CA-101",
+      "localTerm": "Infiltrating Ductal Ca of Breast, Left Outer",
+      "department": "Surgical Oncology",
+      "expectedMapping": "C50.9 / ICD-O-3: 8500/3",
+      "matchComplexity": "High Confidence (Clear clinical synonym)"
+    },
+    {
+      "localCode": "MGH-CA-102",
+      "localTerm": "NSCLC (Non-Small Cell Lung CA) Stage IIIB",
+      "department": "Pulmonology / Thoracic",
+      "expectedMapping": "C34.9 / ICD-O-3: 8046/3",
+      "matchComplexity": "High Confidence (Standard Acronym NSCLC)"
+    },
+    {
+      "localCode": "MGH-CA-103",
+      "localTerm": "HCC with portal hypertension",
+      "department": "Gastroenterology",
+      "expectedMapping": "C22.0",
+      "matchComplexity": "Medium (Abbreviation HCC + secondary finding)"
+    },
+    {
+      "localCode": "MGH-CA-104",
+      "localTerm": "Mass, Thyroid Lobe right side suspicious for Papillary",
+      "department": "Endocrinology",
+      "expectedMapping": "C73 / ICD-O-3: 8260/3",
+      "matchComplexity": "Medium (Suspicious / descriptive phrasing)"
+    },
+    {
+      "localCode": "MGH-LAB-999",
+      "localTerm": "Post-chemo peripheral blood smear atypical blast cells present",
+      "department": "Hematopathology",
+      "expectedMapping": null,
+      "matchComplexity": "Unmatched / Review Required (Lab finding, not definitive diagnosis)"
+    }
+  ]
+}
